@@ -1,0 +1,37 @@
+VS code : https://code.visualstudio.com/download
+Extension to download : 
+Live server
+Auto rename tag
+color picker
+ES7+
+Git graph
+gitlens
+html css support
+JS JSX snippet
+prettier
+tailwind CSS
+
+
+How to comment in HTML :
+<!-- -->
+
+Heading Tag : 
+h1, h2, h3, h4, h5, h6
+
+Paragraph tag : It doesn't entertain return keys and additional spaces
+p
+
+Break tag : 
+br
+
+Horizontal Ruler : 
+hr
+
+Center Align : 
+center
+
+Image tag : takes 2 attribute : src (for image path) and alt (for alternate text) 
+img
+
+Anchor Tag : takes an attribute href to provide the refence link. You can use target attribute (having value of "_blank") to open the hyperlink in new tab
+a
